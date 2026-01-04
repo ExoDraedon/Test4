@@ -1,0 +1,215 @@
+{
+  "servers": [
+    {
+      "id": "1",
+      "ip": "",
+      "name": "Principal",
+      "port": "19132",
+      "imageUrl": "https://media.discordapp.net/attachments/1381652502314745877/1457472748988272721/Proyecto_nuevo_5.png?ex=695c20c5&is=695acf45&hm=3a38b4170432b9dc6948d9ae42538f490d68caea077ef4fbdd9f65c73d7a1ce5&=&format=webp&quality=lossless&width=939&height=939"
+    }
+  ],
+  "elements": [
+    {
+      "x": 50,
+      "y": 8.836560870141529,
+      "id": "title",
+      "text": "EPSTEIN FUCK NIGGERS",
+      "type": "title",
+      "color": "#ff0000",
+      "locked": false,
+      "zIndex": 10,
+      "opacity": 100,
+      "visible": true,
+      "fontSize": 48,
+      "gradient": {
+        "type": "linear",
+        "angle": 90,
+        "colors": [
+          {
+            "color": "#00d4ff",
+            "position": 0
+          },
+          {
+            "color": "#9333ea",
+            "position": 100
+          }
+        ],
+        "enabled": false
+      },
+      "textGlow": {
+        "blur": 20,
+        "color": "#00d4ff",
+        "enabled": false,
+        "strength": 2
+      },
+      "fontWeight": "900",
+      "textShadow": {
+        "layers": [
+          {
+            "blur": 8,
+            "color": "rgba(0,0,0,0.5)",
+            "offsetX": 0,
+            "offsetY": 4
+          }
+        ],
+        "enabled": false
+      },
+      "textStroke": {
+        "color": "#000000",
+        "width": 2,
+        "enabled": false
+      },
+      "entryAnimation": {
+        "type": "none",
+        "delay": 0,
+        "easing": "ease-out",
+        "duration": 500
+      },
+      "textDecoration": "none"
+    },
+    {
+      "x": 50,
+      "y": 47.86149584487535,
+      "id": "subtitle",
+      "text": "Minecraft Bedrock Edition",
+      "type": "subtitle",
+      "color": "#a1a1aa",
+      "locked": false,
+      "zIndex": 9,
+      "opacity": 100,
+      "visible": false,
+      "fontSize": 16,
+      "gradient": {
+        "type": "linear",
+        "angle": 90,
+        "colors": [
+          {
+            "color": "#00d4ff",
+            "position": 0
+          },
+          {
+            "color": "#9333ea",
+            "position": 100
+          }
+        ],
+        "enabled": false
+      },
+      "textGlow": {
+        "blur": 10,
+        "color": "#ffffff",
+        "enabled": false,
+        "strength": 1
+      },
+      "fontWeight": "400",
+      "textShadow": {
+        "layers": [],
+        "enabled": false
+      },
+      "textStroke": {
+        "color": "#000000",
+        "width": 1,
+        "enabled": false
+      },
+      "entryAnimation": {
+        "type": "none",
+        "delay": 100,
+        "easing": "ease-out",
+        "duration": 500
+      }
+    },
+    {
+      "x": 50,
+      "y": 93.04154701972601,
+      "id": "button",
+      "text": "JUGAR",
+      "type": "button",
+      "color": "#000000",
+      "width": 432,
+      "height": 50,
+      "locked": false,
+      "zIndex": 8,
+      "bgColor": "#22d3ee",
+      "opacity": 100,
+      "visible": true,
+      "fontSize": 18,
+      "fontWeight": "700",
+      "borderRadius": 12,
+      "entryAnimation": {
+        "type": "none",
+        "delay": 200,
+        "easing": "ease-out",
+        "duration": 500
+      }
+    }
+  ],
+  "animation": "fade",
+  "background": {
+    "blur": 6,
+    "type": "image",
+    "color": "#0a0a0f",
+    "gradient": {
+      "type": "linear",
+      "angle": 206,
+      "colors": [
+        {
+          "color": "#1a1a2e",
+          "position": 0
+        },
+        {
+          "color": "#424280",
+          "position": 100
+        }
+      ]
+    },
+    "imageUrl": "https://media.discordapp.net/attachments/1381652502314745877/1457472542842290358/Proyecto_nuevo_10.png?ex=695c2094&is=695acf14&hm=8f852e4b00178a9422d0d47e0c9e49a214b0f6fdd74614cecfe28298c85f6e47&=&format=webp&quality=lossless&width=1463&height=822"
+  },
+  "serverButtons": {
+    "glow": {
+      "blur": 20,
+      "color": "#22d3ee",
+      "enabled": false
+    },
+    "size": 81,
+    "style": "circle",
+    "shadow": true,
+    "bgColor": "#000000",
+    "offsetX": 1.8954083778307824,
+    "offsetY": 50,
+    "spacing": 12,
+    "gradient": {
+      "angle": 45,
+      "colors": [
+        {
+          "color": "#22d3ee",
+          "position": 0
+        },
+        {
+          "color": "#9333ea",
+          "position": 100
+        }
+      ],
+      "enabled": false
+    },
+    "position": "left",
+    "showName": false,
+    "bgOpacity": 50,
+    "glassBlur": 10,
+    "nameColor": "#ffffff",
+    "shadowBlur": 15,
+    "borderColor": "#22d3ee",
+    "borderWidth": 2,
+    "glassEffect": true,
+    "hoverEffect": "scale",
+    "orientation": "vertical",
+    "shadowColor": "rgba(34, 211, 238, 0.3)",
+    "glassOpacity": 20,
+    "nameFontSize": 12,
+    "namePosition": "tooltip",
+    "entryAnimation": {
+      "type": "none",
+      "delay": 0,
+      "easing": "ease-out",
+      "duration": 500
+    }
+  }
+}
